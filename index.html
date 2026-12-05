@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Premium Noor-e-Namaz</title>
+  <meta name="description" content="Official Privacy Policy for the Premium Noor-e-Namaz Android application." />
+  <style>
+    :root {
+      --bg-primary: #0b0c10;
+      --bg-surface: #14161f;
+      --bg-elevated: #1b1e2b;
+      --border-gold: rgba(216, 166, 56, 0.35);
+      --gold-bright: #f2c963;
+      --gold-accent: #d8a638;
+      --gold-muted: #b8a67a;
+      --text-primary: #f5f1e6;
+      --text-secondary: #cfc9bc;
+      --emerald: #26d07c;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-primary);
+      background-image: radial-gradient(circle at top center, rgba(216, 166, 56, 0.12), transparent 55%);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 15.5px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 18px 56px;
+    }
+
+    header.hero {
+      background: linear-gradient(145deg, #171923 0%, #101219 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: 18px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand-eyebrow {
+      color: var(--gold-accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      margin: 0 0 6px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      color: var(--gold-bright);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(24px, 4vw, 32px);
+      line-height: 1.25;
+      letter-spacing: 0.3px;
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(216, 166, 56, 0.22);
+      font-size: 12.5px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(216, 166, 56, 0.12);
+      border: 1px solid rgba(216, 166, 56, 0.3);
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .meta-pill.green {
+      background: rgba(38, 208, 124, 0.12);
+      border-color: rgba(38, 208, 124, 0.35);
+      color: var(--emerald);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .summary-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+
+    .summary-card h3 {
+      margin: 0 0 4px;
+      font-size: 13.5px;
+      color: var(--gold-bright);
+    }
+
+    .summary-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    nav.toc {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 22px;
+    }
+
+    nav.toc h2 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-accent);
+      border: none;
+      padding: 0;
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 20px;
+    }
+
+    nav.toc a {
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 13.5px;
+    }
+
+    nav.toc a:hover {
+      color: var(--gold-bright);
+      text-decoration: underline;
+    }
+
+    section.card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid rgba(216, 166, 56, 0.22);
+      color: var(--gold-bright);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 19px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      margin: 16px 0 6px;
+      color: var(--gold-accent);
+      font-size: 15px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    strong {
+      color: var(--text-primary);
+    }
+
+    a {
+      color: var(--gold-bright);
+    }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 12px 0;
+      border-radius: 10px;
+      border: 1px solid rgba(216, 166, 56, 0.25);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 520px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(216, 166, 56, 0.16);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-elevated);
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      background: rgba(242, 201, 99, 0.12);
+      color: var(--gold-bright);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+    }
+
+    .callout {
+      background: rgba(38, 208, 124, 0.08);
+      border-left: 3px solid var(--emerald);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin: 12px 0;
+      color: var(--text-primary);
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--gold-muted);
+      font-size: 12.5px;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(216, 166, 56, 0.2);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+      header.hero, section.card, nav.toc, .summary-card {
+        background: #ffffff;
+        border-color: #cccccc;
+        box-shadow: none;
+      }
+      h1, h2, h3, strong, code, a {
+        color: #111111;
+      }
+      p, li, td {
+        color: #222222;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <p class="brand-eyebrow">Premium Noor-e-Namaz • Legal &amp; Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        Your worship, prayer schedules, and personal preferences belong solely to you. This Privacy Policy
+        explains clearly what information <strong>Premium Noor-e-Namaz</strong> accesses on your Android device,
+        how it is used, and how you remain in full control.
+      </p>
+      <div class="meta-strip">
+        <span class="meta-pill">Effective Date: December 5, 2026</span>
+        <span class="meta-pill">Package: com.aistudio.noorenamaz.qrxkmp</span>
+        <span class="meta-pill green">Offline-First • No Account Required</span>
+      </div>
+    </header>
+
+    <div class="summary-grid" aria-label="Privacy highlights">
+      <div class="summary-card">
+        <h3>No Account Needed</h3>
+        <p>Core prayer timings, Azan alerts, Qibla compass, Al-Quran, Daily Hadith, and Hijri calendar work without creating an account.</p>
+      </div>
+      <div class="summary-card">
+        <h3>On-Device Storage</h3>
+        <p>Your custom timings, bookmarks, fasting logs, Namaz tracker history, and settings stay locally on your phone.</p>
+      </div>
+      <div class="summary-card">
+        <h3>Never Sold or Shared</h3>
+        <p>We do not sell, rent, or trade your personal information, location coordinates, or worship activity to third parties.</p>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>Quick Navigation</h2>
+      <ol>
+        <li><a href="#controller">1. App &amp; Data Controller</a></li>
+        <li><a href="#information">2. Information Accessed &amp; Stored</a></li>
+        <li><a href="#permissions">3. Android Permissions Explained</a></li>
+        <li><a href="#jamaat-silent">4. Automatic Jamaat Silent Mode &amp; Audio</a></li>
+        <li><a href="#third-party">5. Third-Party Services &amp; APIs</a></li>
+        <li><a href="#ads-payments">6. Advertising &amp; Google Play Billing</a></li>
+        <li><a href="#security">7. Data Security &amp; Retention</a></li>
+        <li><a href="#rights">8. Your Privacy Choices &amp; Deletion</a></li>
+        <li><a href="#children">9. Children's Privacy</a></li>
+        <li><a href="#changes">10. Changes &amp; Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section class="card" id="controller">
+        <h2>1. App &amp; Data Controller</h2>
+        <p>
+          This Privacy Policy applies to the <strong>Premium Noor-e-Namaz</strong> Android application
+          (package ID <code>com.aistudio.noorenamaz.qrxkmp</code>), published by
+          <strong>[COMPANY_OR_DEVELOPER_NAME]</strong> ("we", "our", or "us").
+        </p>
+        <p>
+          By installing or using Premium Noor-e-Namaz, you agree to the practices described in this document.
+          If you have any questions regarding privacy or data protection, please contact us using the details in
+          <a href="#changes">Section 10</a>.
+        </p>
+      </section>
+
+      <section class="card" id="information">
+        <h2>2. Information Accessed &amp; Stored</h2>
+        <p>
+          Premium Noor-e-Namaz is designed on an <strong>offline-first, privacy-minimized</strong> architecture.
+          We do not require user registration, phone numbers, or personal profiles.
+        </p>
+
+        <h3>A. Location Data (Optional &amp; Foreground Only)</h3>
+        <ul>
+          <li>
+            <strong>Manual City Selection:</strong> You may select any built-in city or enter coordinates manually
+            without granting GPS permission.
+          </li>
+          <li>
+            <strong>Optional GPS Access:</strong> Only if you explicitly tap GPS detection and approve Android's
+            location prompt, the app reads your device's approximate or precise coordinates while in the foreground
+            to compute accurate solar prayer timings, Sehri/Iftar schedules, Qibla direction toward the Kaaba,
+            and nearby Masjids on the Namaz Guide map.
+          </li>
+          <li>
+            <strong>No Background Tracking:</strong> The app never requests background location access
+            (<code>ACCESS_BACKGROUND_LOCATION</code>) and does not track your movement history.
+          </li>
+        </ul>
+
+        <h3>B. Device Motion &amp; Orientation Sensors</h3>
+        <p>
+          When you open the <strong>Qibla Compass</strong>, the app reads your device's accelerometer and
+          magnetometer sensors in real time to calculate true Qibla heading. Sensor values are processed strictly
+          in memory on your device and are never saved or transmitted.
+        </p>
+
+        <h3>C. Local App Preferences &amp; Worship Records</h3>
+        <p>
+          The following user data is stored exclusively in private on-device storage (Android Room SQLite database,
+          Jetpack DataStore, and SharedPreferences):
+        </p>
+        <ul>
+          <li>Selected city, calculation method, Asr juristic school, Hijri offset, and app language (English, Hindi, Urdu).</li>
+          <li>Custom Azan, Jamaat, Jummah, Pre-Salah Wudu reminder, and Automatic Sehri reminder schedules.</li>
+          <li>Selected Azan voices, downloaded offline Azan MP3 cache, and any custom audio file you import via Android's system file picker.</li>
+          <li>Al-Quran reading progress, Quran &amp; PDF bookmarks, Daily Hadith bookmarks, Ramadan/Sunnah fasting logs, and Namaz completion logs.</li>
+          <li>Optional referral status and locally hashed device fingerprint (one-way SHA-256) used solely to prevent duplicate or self-referral abuse.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="permissions">
+        <h2>3. Android Permissions Explained</h2>
+        <p>
+          Premium Noor-e-Namaz requests only the permissions strictly necessary for its Islamic utility features:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Android Permission</th>
+                <th>Purpose in Premium Noor-e-Namaz</th>
+                <th>Optional?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>ACCESS_FINE_LOCATION</code><br /><code>ACCESS_COARSE_LOCATION</code></td>
+                <td>Calculates exact solar prayer timings, Qibla bearing, and displays nearby Masjids on the map.</td>
+                <td>Yes (manual city works offline)</td>
+              </tr>
+              <tr>
+                <td><code>POST_NOTIFICATIONS</code></td>
+                <td>Delivers Azan alerts, 10-minute Pre-Salah Wudu reminders, Jamaat notices, and Sehri wake-up alarms.</td>
+                <td>Yes (required for alerts)</td>
+              </tr>
+              <tr>
+                <td><code>SCHEDULE_EXACT_ALARM</code></td>
+                <td>Triggers Azan, Sehri, and Automatic Jamaat Silent Mode on the exact scheduled minute.</td>
+                <td>Yes (recommended for accuracy)</td>
+              </tr>
+              <tr>
+                <td><code>ACCESS_NOTIFICATION_POLICY</code></td>
+                <td>Allows Automatic Jamaat Silent Mode (and Authorized DND Backup if blocked by Android) during Jamaat and restores your prior sound mode afterward.</td>
+                <td>Yes (OFF by default)</td>
+              </tr>
+              <tr>
+                <td><code>FOREGROUND_SERVICE</code><br /><code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td>
+                <td>Plays full-length Azan, Sehri alarm, and Dua audio reliably with lock-screen mute/dismiss controls.</td>
+                <td>System-managed</td>
+              </tr>
+              <tr>
+                <td><code>WAKE_LOCK</code> &amp; <code>RECEIVE_BOOT_COMPLETED</code></td>
+                <td>Wakes the device cleanly for scheduled prayers and reschedules alarms after phone restart or timezone change.</td>
+                <td>System-managed</td>
+              </tr>
+              <tr>
+                <td><code>VIBRATE</code></td>
+                <td>Provides optional vibration feedback for prayer alerts when enabled by the user.</td>
+                <td>System-managed</td>
+              </tr>
+              <tr>
+                <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Loads Nearby Masjids via Google Maps/Places, fetches Quran editions/PDFs, and caches public-domain Azan voices offline.</td>
+                <td>System-managed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout">
+          <strong>Zero Broad Storage Permissions:</strong> Premium Noor-e-Namaz does <strong>not</strong> request
+          <code>READ_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or broad phone file access. When you
+          import a custom Azan or Sehri ringtone, Android's secure system picker grants access only to the single
+          audio file you choose.
+        </div>
+      </section>
+
+      <section class="card" id="jamaat-silent">
+        <h2>4. Automatic Jamaat Silent Mode &amp; Audio Controls</h2>
+        <p>
+          <strong>Automatic Jamaat Silent Mode</strong> is strictly <strong>OFF by default</strong>. If you turn it
+          ON and grant one-time Sound / Do Not Disturb Policy Access:
+        </p>
+        <ul>
+          <li>The app activates Silent Mode (or Authorized Android DND Backup if your device blocks direct silent mode) strictly at your configured Jamaat start time — never at Azaan time.</li>
+          <li>The app saves your exact previous ringer/DND state locally and automatically restores it when the selected Jamaat duration ends or after a device reboot.</li>
+          <li>Incoming calls are never blocked, rejected, or disconnected, and the app never accesses your call logs, contacts, or message contents.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="third-party">
+        <h2>5. Third-Party Services &amp; APIs</h2>
+        <p>
+          While most features run 100% offline, specific optional online features connect to reputable third-party
+          providers:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Maps Platform (Maps SDK for Android &amp; Places API):</strong> When you view the Nearby
+            Masjids &amp; Jamaat map inside Namaz Guide, your selected map center coordinates are sent to Google
+            Maps / Places API to render map tiles and find nearby mosques. Use of Google Maps is governed by the
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+          </li>
+          <li>
+            <strong>Islamic Content &amp; Public Domain Audio Mirrors (AlQuran Cloud, Internet Archive, Wikimedia Commons):</strong>
+            Used solely to download verified Quran translations, Islamic PDF resources, and public-domain Muezzin
+            Azan audio files for offline caching on your device. No personal identifiers are attached to these requests.
+          </li>
+          <li>
+            <strong>External Navigation Apps:</strong> Tapping "Navigate to Jamaat" hands off destination coordinates
+            to Google Maps or your preferred maps/browser app via a standard Android intent.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="ads-payments">
+        <h2>6. Advertising &amp; Google Play Billing</h2>
+        <ul>
+          <li>
+            <strong>Worship-Safe Advertising Policy:</strong> Any ads displayed in free tiers follow Google Play
+            content standards and are strictly suppressed during Azan, Jamaat countdown, Prayer in Progress, and
+            Al-Quran reading/recitation.
+          </li>
+          <li>
+            <strong>Google Play Billing:</strong> Optional Premium subscriptions are handled entirely by Google Play
+            Billing. We never collect, process, or store your payment card, UPI, or banking credentials.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="security">
+        <h2>7. Data Security &amp; Retention</h2>
+        <p>
+          All local user preferences and logs are stored inside Android's application-private sandbox directory,
+          protected by the Android operating system's app isolation model. All network requests use encrypted HTTPS
+          connections. We retain no personal user database on external servers.
+        </p>
+      </section>
+
+      <section class="card" id="rights">
+        <h2>8. Your Privacy Choices &amp; Data Deletion</h2>
+        <p>You have full, immediate control over your data at all times:</p>
+        <ul>
+          <li><strong>Revoke Permissions:</strong> Disable Location, Notifications, Alarms &amp; Reminders, or Do Not Disturb Access anytime in <em>Android Settings → Apps → Premium Noor-e-Namaz</em>.</li>
+          <li><strong>Reset In-App Preferences:</strong> Reset custom timings, Azan sounds, or toggle Automatic Jamaat Silent Mode OFF directly inside the app.</li>
+          <li><strong>Delete All Data Permanently:</strong> Go to <em>Android Settings → Apps → Premium Noor-e-Namaz → Storage → Clear Storage / Clear Data</em>, or uninstall the application. This permanently erases all local preferences, bookmarks, logs, and cached audio files from your device.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="children">
+        <h2>9. Children's Privacy</h2>
+        <p>
+          Premium Noor-e-Namaz is a family-friendly religious utility suitable for all ages. Because we do not collect
+          user accounts, personal profiles, or behavioral tracking data, we do not knowingly collect personally
+          identifiable information from children under the age of 13 (or the minimum age required in your country).
+          If you believe any personal data was inadvertently shared with us via support email, contact us and we will
+          promptly delete it.
+        </p>
+      </section>
+
+      <section class="card" id="changes">
+        <h2>10. Changes to This Policy &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect new app features, Android platform changes, or
+          Google Play policy updates. Any revisions will be posted with an updated Effective Date both in our hosted
+          HTML policy and inside the app under <strong>Settings → Legal &amp; Policies → Privacy Policy</strong>.
+        </p>
+        <p>
+          <strong>Publisher / Data Controller:</strong> [COMPANY_OR_DEVELOPER_NAME]<br />
+          <strong>Support Email:</strong> [SUPPORT_EMAIL_PLACEHOLDER]<br />
+          <strong>Address:</strong> [REGISTERED_ADDRESS_PLACEHOLDER]
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Premium Noor-e-Namaz</strong> — Pray • Worship • Be Blessed</p>
+      <p>&copy; 2026 [COMPANY_OR_DEVELOPER_NAME]. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
